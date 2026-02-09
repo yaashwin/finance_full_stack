@@ -1,4 +1,4 @@
-/* App Layout */
+ /* App Layout */
 .app {
   min-height: 100vh;
   display: flex;
@@ -8,6 +8,7 @@
 /* Header */
 .app-header {
   background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+  background-image: url("/home/yaashwin/finance_project/finance-report-app/public/pictures/stock-market-finance-business-economy-trend-graph-digital-technology-photo.jpg");
   color: #fff;
   padding: 40px 20px;
   text-align: center;
@@ -59,6 +60,7 @@
   align-items: center;
   gap: 12px;
   margin-bottom: 15px;
+  flex-wrap: wrap;
 }
 
 .section-header h2 {
@@ -89,6 +91,20 @@
   font-size: 13px;
   color: #4a5568;
   font-weight: 500;
+}
+
+.results-type-badge {
+  background-color: #ebf8ff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: #2b6cb0;
+  font-weight: 500;
+}
+
+.results-type-badge.summary {
+  background-color: #f0fff4;
+  color: #276749;
 }
 
 /* Error Banner */
@@ -124,7 +140,8 @@
 }
 
 /* Collective Mode Info */
-.collective-info {
+.collective-info,
+.total-info {
   background-color: #fff;
   border: 1px solid #e2e8f0;
   border-radius: 12px;
@@ -139,6 +156,10 @@
   padding: 20px;
   background-color: #ebf8ff;
   border-radius: 10px;
+}
+
+.info-card-total {
+  background-color: #f0fff4;
 }
 
 .info-icon {
@@ -161,14 +182,18 @@
   font-weight: 700;
 }
 
-.generate-all-button {
+.info-card-total .info-content strong {
+  color: #276749;
+}
+
+.generate-all-button,
+.generate-total-button {
   display: inline-flex;
   align-items: center;
   gap: 10px;
   padding: 16px 32px;
   font-size: 16px;
   font-weight: 600;
-  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
   color: #fff;
   border: none;
   border-radius: 10px;
@@ -176,17 +201,32 @@
   transition: all 0.3s ease;
 }
 
-.generate-all-button:hover:not(:disabled) {
+.generate-all-button {
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+}
+
+.generate-total-button {
+  background: linear-gradient(135deg, #4a90a4 0%, #3d7a8c 100%);
+}
+
+.generate-all-button:hover:not(:disabled),
+.generate-total-button:hover:not(:disabled) {
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(72, 187, 120, 0.4);
 }
 
-.generate-all-button:disabled {
+.generate-total-button:hover:not(:disabled) {
+  box-shadow: 0 6px 20px rgba(74, 144, 164, 0.4);
+}
+
+.generate-all-button:disabled,
+.generate-total-button:disabled {
   opacity: 0.7;
   cursor: not-allowed;
 }
 
-.generate-all-button.loading {
+.generate-all-button.loading,
+.generate-total-button.loading {
   background: linear-gradient(135deg, #a0aec0 0%, #718096 100%);
 }
 
@@ -278,9 +318,11 @@
   }
 
   .results-count {
-    width: 100%;
-    text-align: center;
     margin-left: 0;
+    margin-top: 10px;
+  }
+  
+  .results-type-badge {
     margin-top: 10px;
   }
 }

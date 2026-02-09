@@ -1,4 +1,4 @@
-.mode-selection-container {
+/* .mode-selection-container {
   margin: 25px 0;
 }
 
@@ -84,6 +84,93 @@
 .radio-dot {
   width: 12px;
   height: 12px;
+  background-color: #4a90a4;
+  border-radius: 50%;
+} */
+ .mode-selection-container {
+  margin: 25px 0;
+}
+
+.mode-title {
+  font-size: 18px;
+  color: #2d3748;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.mode-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px;
+}
+
+.mode-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.mode-card:hover {
+  border-color: #4a90a4;
+  box-shadow: 0 4px 12px rgba(74, 144, 164, 0.15);
+}
+
+.mode-card.active {
+  border-color: #4a90a4;
+  background-color: #f0f9ff;
+  box-shadow: 0 4px 12px rgba(74, 144, 164, 0.2);
+}
+
+.mode-icon {
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.mode-content {
+  flex: 1;
+}
+
+.mode-content h4 {
+  font-size: 15px;
+  color: #2d3748;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.mode-content p {
+  font-size: 12px;
+  color: #718096;
+  line-height: 1.4;
+}
+
+.mode-radio {
+  flex-shrink: 0;
+}
+
+.radio-circle {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #cbd5e0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.radio-circle.checked {
+  border-color: #4a90a4;
+}
+
+.radio-dot {
+  width: 10px;
+  height: 10px;
   background-color: #4a90a4;
   border-radius: 50%;
 }

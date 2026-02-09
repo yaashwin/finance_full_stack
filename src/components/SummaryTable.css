@@ -1,0 +1,212 @@
+.summary-table-container {
+  margin: 30px 0;
+  background-color: #fff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.summary-header {
+  padding: 20px 25px;
+  background: linear-gradient(135deg, #2d5016 0%, #4a7c23 100%);
+  color: #fff;
+}
+
+.summary-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.summary-subtitle {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 10px;
+}
+
+/* Included Combinations Section */
+.included-combinations {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.combinations-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 10px;
+}
+
+.combinations-icon {
+  font-size: 14px;
+}
+
+.combinations-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.combination-badge {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 4px 10px;
+  border-radius: 15px;
+  font-size: 11px;
+  color: #fff;
+}
+
+.total-rows-info {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 8px;
+}
+
+.total-rows-info strong {
+  color: #fff;
+}
+
+/* Table Styles */
+.summary-table-container .table-wrapper {
+  overflow-x: auto;
+  padding: 0;
+}
+
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 1150px;
+}
+
+.summary-table th {
+  background-color: #f7fafc;
+  color: #4a5568;
+  font-weight: 600;
+  padding: 14px 10px;
+  text-align: center;
+  border-bottom: 2px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.summary-table th.metric-header {
+  text-align: left;
+  min-width: 140px;
+  position: sticky;
+  left: 0;
+  background-color: #f7fafc;
+  z-index: 1;
+}
+
+.summary-table th.ytd-header {
+  background-color: #ebf8ff;
+  color: #2b6cb0;
+  font-weight: 700;
+}
+
+.summary-table th.achievement-header {
+  background-color: #f0fff4;
+  color: #276749;
+  font-weight: 700;
+  min-width: 110px;
+}
+
+.summary-table td {
+  padding: 14px 10px;
+  text-align: center;
+  border-bottom: 1px solid #edf2f7;
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+  font-size: 12px;
+}
+
+.summary-table td.metric-name {
+  text-align: left;
+  font-weight: 500;
+  color: #2d3748;
+  font-family: inherit;
+  font-size: 14px;
+  position: sticky;
+  left: 0;
+  background-color: #fff;
+  z-index: 1;
+}
+
+.summary-table tr:hover td {
+  background-color: #f7fafc;
+}
+
+.summary-table tr:hover td.metric-name {
+  background-color: #f7fafc;
+}
+
+.summary-table tr.percent-row td.metric-name {
+  color: #718096;
+  font-style: italic;
+}
+
+/* Cell value styling */
+.summary-table .cell-zero {
+  color: #a0aec0;
+}
+
+.summary-table .cell-positive {
+  color: #276749;
+}
+
+.summary-table .cell-negative {
+  color: #c53030;
+  font-weight: 600;
+}
+
+/* YTD column styling */
+.summary-table .ytd-cell {
+  background-color: #ebf8ff !important;
+  font-weight: 600;
+}
+
+.summary-table .ytd-cell.cell-negative {
+  background-color: #fff5f5 !important;
+}
+
+.summary-table .ytd-cell.cell-positive {
+  background-color: #f0fff4 !important;
+}
+
+/* Achievement column styling */
+.summary-table .achievement-cell {
+  background-color: #f0fff4 !important;
+  font-weight: 600;
+}
+
+.summary-table .achievement-cell.cell-negative {
+  background-color: #fff5f5 !important;
+}
+
+.summary-table .achievement-cell.cell-positive {
+  background-color: #f0fff4 !important;
+  color: #276749;
+}
+
+/* Scrollbar styling */
+.summary-table-container .table-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.summary-table-container .table-wrapper::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.summary-table-container .table-wrapper::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.summary-table-container .table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
