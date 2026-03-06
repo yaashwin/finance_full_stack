@@ -2131,7 +2131,7 @@ const isLicencePractice = (practice) => {
     lower === 'license' || 
     lower === 'lisence' || 
     lower === 'liscence' ||
-    lower === 'licensing'
+    lower === 'licenses'
   );
 };
 
